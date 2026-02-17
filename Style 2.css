@@ -1,0 +1,55 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+
+.head{
+  background-color:black;
+  color:white;
+  text-align: center;
+  padding: 10px;
+}
+
+.foods div{
+  border-color:black;
+  border-width:3px;
+  border-style:solid;
+  display: inline-block;
+  width:100px;
+  margin: 5px;
+}
+
+.foods{
+  text-align: center;
+  margin-top:10px;
+}
+
+.first{
+  background-color: black;
+  color:white;
+  padding: 4px;
+}
+
+.first:hover{
+  background-color: white;
+  color:black;
+}
+
+.end{
+  background-color: black;
+  color:white;
+  margin-top:10px;
+  padding: 10px;
+}
+
+.last{
+  background-color: yellow;
+  color:black;
+  width:80%;
+  margin-top: 10px;
+}
+
+.last:hover{
+  background-color: gray;
+}
